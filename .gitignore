@@ -24,3 +24,6 @@ coverage*.xml
 ## OS
 Thumbs.db
 .DS_Store
+
+# LeetCode denemeleri
+deneme.cs
