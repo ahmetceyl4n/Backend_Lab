@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- TargetFramework, Nullable ve ImplicitUsings kökteki Directory.Build.props'tan gelir. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DotnetBackendLab.ThreadPoolStarvation.LoadTester</RootNamespace>
+  </PropertyGroup>
+
+</Project>
