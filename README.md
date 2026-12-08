@@ -20,7 +20,7 @@ başına çalışır. Konular zamanla tek tek eklenir.
 | 02 | SOLID ve design pattern'ler | [02-SolidPatterns](02-SolidPatterns/) | [Notlar](02-SolidPatterns/02-solid-patterns-notlar.md) | [Sorular](02-SolidPatterns/02-solid-patterns-sorular.md) | ✅ Hazır |
 | 03 | ASP.NET Core temelleri | [03-AspNetCoreBasics](03-AspNetCoreBasics/) | [Notlar](03-AspNetCoreBasics/03-aspnet-core-notlar.md) | [Sorular](03-AspNetCoreBasics/03-aspnet-core-sorular.md) | ✅ Hazır |
 | 04 | Thread/Task/async | [04-ThreadsAsync](04-ThreadsAsync/) | [NOTES.md](04-ThreadsAsync/NOTES.md) | — | ✅ Hazır |
-| 05 | EF Core | — | — | — | Planlandı |
+| 05 | EF Core | [05-EfCore](05-EfCore/) | [Notlar](05-EfCore/05-ef-core-notlar.md) | [Sorular](05-EfCore/05-ef-core-sorular.md) | ✅ Hazır |
 | 06 | SQL | — | — | — | Planlandı |
 | 07 | Algoritma | — | — | — | Planlandı |
 | 08 | HTTP ve REST | — | — | — | Planlandı |

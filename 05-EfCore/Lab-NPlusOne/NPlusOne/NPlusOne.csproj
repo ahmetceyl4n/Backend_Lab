@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- TargetFramework, Nullable ve ImplicitUsings kökteki Directory.Build.props'tan gelir. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DotnetBackendLab.NPlusOne</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.*" />
+    <!-- Lazy loading proxy'leri: N+1'i "kendiliğinden" üreten senaryo için -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="10.0.*" />
+  </ItemGroup>
+
+</Project>
